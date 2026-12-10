@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use the MortgageEval open sample, please cite it as below."
+title: "MortgageEval Open Sample Questions"
+type: dataset
+authors:
+  - family-names: Barry
+    given-names: Shaun
+date-released: "2026-12-10"
+url: "https://mortgageeval.com"
+repository: "https://huggingface.co/datasets/keeptheclient/mortgageeval-open-questions"
+repository-code: "https://github.com/XBitcoinBytes/mortgageeval-open-questions"
+license: CC-BY-4.0
+abstract: "The open portion (78 of 1,000 questions) of the MortgageEval benchmark, which tests how AI assistants give borrower-facing mortgage advice. Question text and item metadata only; answer keys are withheld."
+keywords:
+  - mortgage
+  - benchmark
+  - evaluation
+  - large language models
+  - ai safety
