@@ -10,6 +10,7 @@ url: "https://mortgageeval.com"
 repository: "https://huggingface.co/datasets/keeptheclient/mortgageeval-open-questions"
 repository-code: "https://github.com/XBitcoinBytes/mortgageeval-open-questions"
 license: CC-BY-4.0
+doi: 10.5281/zenodo.25074350
 abstract: "The open portion (78 of 1,000 questions) of the MortgageEval benchmark, which tests how AI assistants give borrower-facing mortgage advice. Question text and item metadata only; answer keys are withheld."
 keywords:
   - mortgage

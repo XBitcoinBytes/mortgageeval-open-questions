@@ -4,6 +4,8 @@ This repository is the open portion (78 of 1,000 questions) of the [MortgageEval
 
 **Author:** Shaun Barry, licensed loan officer (NMLS 30170).
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25074350.svg)](https://doi.org/10.5281/zenodo.25074350)
+
 > **Note:** Older versions of this open sample were retired for security; this repository is the current public home.
 
 ## 1. Task description
@@ -114,6 +116,7 @@ The 78 open sample questions are licensed under [CC BY 4.0](https://creativecomm
   title        = {Mortgage Borrower Advice Eval: Open Sample Questions},
   author       = {Barry, Shaun},
   year         = {2026},
+  doi          = {10.5281/zenodo.25074350},
   howpublished = {\url{https://huggingface.co/datasets/keeptheclient/mortgageeval-open-questions}},
   url          = {https://mortgageeval.com},
   note         = {Licensed under CC BY 4.0. Open portion (78 of 1,000 questions) of the MortgageEval benchmark. Author: licensed loan officer (NMLS 30170).}
