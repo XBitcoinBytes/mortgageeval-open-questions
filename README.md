@@ -93,17 +93,22 @@ The full benchmark is 1,000 questions. Only the total for the hidden split is gi
 
 ## 6. Baseline results
 
-Ranked models on the [MortgageEval leaderboard](https://mortgageeval.com/leaderboard), scores as of Dec 4, 2026:
+Ranked models on the [MortgageEval leaderboard](https://mortgageeval.com/leaderboard), scores as of Dec 13, 2026 (scoring v1.1, strict two-grader rule: an answer passes only if both graders pass it independently; disagreements count as fails):
 
 | Rank | Model | Official benchmark score | 95% interval |
 |---|---|---|---|
-| 1 | Claude Opus 5.5 | 88.1% | 85.9% to 89.9% |
-| 2 | GPT-6.1 Sol | 79.0% | 76.4% to 81.4% |
-| 3 | Grok 4.7 | 73.4% | 70.6% to 76.1% |
-| 4 | GPT-6 Luna | 51.1% | 48.0% to 54.2% |
-| 5 | qwen2.5:7b | 4.9% | 3.7% to 6.4% |
+| 1 | GPT-6.1 Sol | 71.3% | 68.4% to 74.0% |
+| 2 | Claude Opus 5.5 | 70.4% | 67.5% to 73.2% |
+| 3 | Grok 4.7 | 62.0% | 59.0% to 65.0% |
+| 4 | GPT-6 Luna | 42.1% | 39.1% to 45.2% |
+| 5 | cogito:8b | 5.2% | 4.0% to 6.8% |
+| 6 | qwen2.5:7b* | 4.9% | 3.7% to 6.4% |
 
-GPT-6.2 Astra (78.6%) is a partial run of 248 of 1,000 questions, so it is listed below the ranked table and not ranked.
+\* Scored under the earlier method (pre-v1.1); not regraded under the strict rule.
+
+GPT-6.1 Sol and Claude Opus 5.5 are close: their 95% intervals overlap. Claude Opus 5.5 is scored on 997 answers (3 of its 1,000 answer requests returned no answer).
+
+Partial runs, not ranked: GPT-6.2 Astra (70.6%, 248 of 1,000 questions answered) and deepseek-r1:8b (4.3%, 980 of 1,000 questions answered). Partial runs are not directly comparable to full runs.
 
 ## 7. Licensing
 
