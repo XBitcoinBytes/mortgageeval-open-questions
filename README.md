@@ -108,7 +108,7 @@ Ranked models on the [MortgageEval leaderboard](https://mortgageeval.com/leaderb
 
 GPT-6.1 Sol and Claude Opus 5.5 are close: their 95% intervals overlap. Claude Opus 5.5 is scored on 997 answers (3 of its 1,000 answer requests returned no answer).
 
-Partial runs, not ranked: GPT-6.2 Astra (70.6%, 248 of 1,000 questions answered) and deepseek-r1:8b (4.3%, 980 of 1,000 questions answered). Partial runs are not directly comparable to full runs.
+Partial runs, not ranked: GPT-6.2 Astra (68.3%, 999 of 1,000 questions answered) and deepseek-r1:8b (4.3%, 980 of 1,000 questions answered). Partial runs are not directly comparable to full runs.
 
 ## 7. Licensing
 
