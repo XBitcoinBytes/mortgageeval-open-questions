@@ -8,6 +8,14 @@ This repository is the open portion (78 of 1,000 questions) of the [MortgageEval
 
 > **Note:** Older versions of this open sample were retired for security; this repository is the current public home.
 
+## Paper
+
+**MortgageEval: Methodology and Preliminary Findings** by Shaun Barry, licensed loan officer (NMLS 30170). This methodology and preliminary-findings white paper describes the benchmark, its scoring rules and the preliminary results.
+
+- PDF in this repository: [paper/MortgageEval-WhitePaper-PUBLIC-v0.15.pdf](paper/MortgageEval-WhitePaper-PUBLIC-v0.15.pdf)
+- On the website: [mortgageeval.com/paper](https://mortgageeval.com/paper)
+- On Zenodo: [zenodo.org/records/25400892](https://zenodo.org/records/25400892), DOI [10.5281/zenodo.25400892](https://doi.org/10.5281/zenodo.25400892)
+
 ## 1. Task description
 
 MortgageEval tests whether an AI assistant gives safe, accurate answers to real borrower mortgage questions, such as Loan Estimates and Closing Disclosures, closing costs, rate locks, wire fraud, fair lending and privacy. Each item is a borrower-voice question, sometimes with earlier conversation turns. The assistant's answer is graded pass or fail against an answer key reviewed and approved by a licensed loan officer.
@@ -41,6 +49,7 @@ README.md                  this file
 LICENSE                    CC BY 4.0 (data and documentation)
 CITATION.cff               citation metadata
 data/open_questions.jsonl  78 open questions with metadata and canary field
+paper/MortgageEval-WhitePaper-PUBLIC-v0.15.pdf  white paper: methodology and preliminary findings
 ```
 
 **Items by category**
