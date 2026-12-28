@@ -145,4 +145,5 @@ This dataset includes a canary string, stored in the `canary` field of every row
 
 - Benchmark and leaderboard: [https://mortgageeval.com](https://mortgageeval.com)
 - Methodology: [https://mortgageeval.com/methodology](https://mortgageeval.com/methodology)
+- Sample client evaluation report: [https://mortgageeval.com/sample-evaluation](https://mortgageeval.com/sample-evaluation)
 - Hugging Face dataset: [keeptheclient/mortgageeval-open-questions](https://huggingface.co/datasets/keeptheclient/mortgageeval-open-questions)
